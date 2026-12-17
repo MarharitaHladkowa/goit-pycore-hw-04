@@ -1,4 +1,3 @@
-
 def calculate_salary_stats(file_path):
     total = 0.0
     count = 0
@@ -11,8 +10,8 @@ def calculate_salary_stats(file_path):
                 count += 1
         average = total / count
         return (total, average)
-    except (FileNotFoundError, ValueError, ZeroDivisionError, IndexError) as error:
+    except (FileNotFoundError, ValueError, ZeroDivisionError) as error:
         print(f"Ошибка: {error}")
 total, average = calculate_salary_stats("salary_file.txt")
-print(f"Загальна сума заробітної плати: {total}, Середня заробітна плата: {average}")
+print(f"Загальна сума заробітної плати: {total:g}, Середня заробітна плата: {average:g}")
    
