@@ -19,7 +19,6 @@ print(f"Загальна сума заробітної плати: {total:g}, С
 
 # Друге завдання
 
-import test
 def get_cats_info(path):
     cats_info = []
     try:
@@ -35,12 +34,23 @@ def get_cats_info(path):
 cats_info = get_cats_info("cats.txt")
 
 print(cats_info)
+def get_cats_info(path):
+    cats_info = []
+    try:
+        with open(path, "r", encoding="utf-8") as file:
+            for line in file:
+                parts = line.strip().split(",")
+                id, name, age = parts
+                cats_info.append({"id": id, "name": name, "age":age})
+        return cats_info
+    except (FileNotFoundError, ValueError) as error:
+        print(f"Ошибка: {error}")
+        return []
+def main():
+    cats_info = get_cats_info("cats.txt")
+    print(cats_info)
 
-def say_hello(name):
-    print(f'Hello, {name}')
-
-if __name__ == '__main__':
-    print("You imported hello.py")
-    say_hello('user')
+if __name__ == "__main__":
+    main()
 
 
