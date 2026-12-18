@@ -1,4 +1,24 @@
+  #Перше завдання 
+
+def calculate_salary_stats(file_path):
+    total = 0.0
+    count = 0
+
+    try:
+        with open(file_path, "r", encoding="utf-8") as file:
+            for line in file:
+                parts = line.split(",")
+                total += float(parts[1])
+                count += 1
+        average = total / count
+        return (total, average)
+    except (FileNotFoundError, ValueError, ZeroDivisionError) as error:
+        print(f"Ошибка: {error}")
+total, average = calculate_salary_stats("salary_file.txt")
+print(f"Загальна сума заробітної плати: {total:g}, Середня заробітна плата: {average:g}")
+
 # Друге завдання
+
 import test
 def get_cats_info(path):
     cats_info = []
@@ -13,7 +33,14 @@ def get_cats_info(path):
         print(f"Ошибка: {error}")
         return []
 cats_info = get_cats_info("cats.txt")
-print (dir(test))
+
 print(cats_info)
+
+def say_hello(name):
+    print(f'Hello, {name}')
+
+if __name__ == '__main__':
+    print("You imported hello.py")
+    say_hello('user')
 
 
