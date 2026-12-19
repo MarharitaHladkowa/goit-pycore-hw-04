@@ -49,4 +49,4 @@ def get_cats_info(path):
         return []
 cats_info = get_cats_info("cats.txt")
 print(cats_info)
-print(sys.version)
+sys.platform
