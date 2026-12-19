@@ -1,7 +1,5 @@
-  #Перше завдання 
-
 import sys
-
+#Перше завдання 
 
 def calculate_salary_stats(file_path):
     total = 0.0
@@ -51,7 +49,4 @@ def get_cats_info(path):
         return []
 cats_info = get_cats_info("cats.txt")
 print(cats_info)
-
-
-print(sys.path)
-
+print(sys.version)
