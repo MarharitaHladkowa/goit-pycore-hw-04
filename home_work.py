@@ -1,5 +1,8 @@
   #Перше завдання 
 
+import sys
+
+
 def calculate_salary_stats(file_path):
     total = 0.0
     count = 0
@@ -46,11 +49,9 @@ def get_cats_info(path):
     except (FileNotFoundError, ValueError) as error:
         print(f"Ошибка: {error}")
         return []
-def main():
-    cats_info = get_cats_info("cats.txt")
-    print(cats_info)
+cats_info = get_cats_info("cats.txt")
+print(cats_info)
 
-if __name__ == "__main__":
-    main()
 
+print(sys.path)
 
