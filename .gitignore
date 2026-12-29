@@ -1,0 +1,18 @@
+# Виртуальное окружение Python
+.venv/
+venv/
+env/
+
+# Кэш и служебные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Настройки редакторов и IDE
+.vscode/
+.idea/
+
+# Служебные файлы ОС
+.DS_Store
+Thumbs.db
